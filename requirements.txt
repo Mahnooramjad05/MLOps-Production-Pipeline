@@ -1,0 +1,12 @@
+pandas
+numpy
+xgboost
+scikit-learn
+mlflow
+fastapi
+uvicorn
+scipy
+pydantic
+python-dotenv
+pytest
+docker
